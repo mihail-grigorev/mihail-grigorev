@@ -14,7 +14,7 @@
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/readme/ai-small.svg">
-    <img src="./assets/readme/ai.svg" width="100%" alt="Искусственный интеллект">
+    <img src="./assets/readme/ai.svg" width="100%" alt="Искусственный интеллект · Python · Ollama">
   </picture>
 </p>
 
@@ -27,7 +27,7 @@
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/readme/data-small.svg">
-    <img src="./assets/readme/data.svg" width="100%" alt="Инженерия данных">
+    <img src="./assets/readme/data.svg" width="100%" alt="Инженерия данных · Airflow · Spark">
   </picture>
 </p>
 
@@ -40,7 +40,7 @@
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/readme/bi-small.svg">
-    <img src="./assets/readme/bi.svg" width="100%" alt="Аналитика данных">
+    <img src="./assets/readme/bi.svg" width="100%" alt="Аналитика данных · SQL · ClickHouse">
   </picture>
 </p>
 
@@ -53,7 +53,7 @@
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/readme/analysis-small.svg">
-    <img src="./assets/readme/analysis.svg" width="100%" alt="Системный анализ">
+    <img src="./assets/readme/analysis.svg" width="100%" alt="Системный анализ · BPMN · UML">
   </picture>
 </p>
 
@@ -66,7 +66,7 @@
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/readme/backend-small.svg">
-    <img src="./assets/readme/backend.svg" width="100%" alt="Серверная разработка">
+    <img src="./assets/readme/backend.svg" width="100%" alt="Серверная разработка · Flask · MongoDB">
   </picture>
 </p>
 
