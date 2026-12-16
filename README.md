@@ -1,77 +1,62 @@
-<h1 align="center">Hi there, I'm Mihail 👋</h1>
-<h3 align="center">Data Engineer · Analytics Engineer · Data Analyst</h3>
-
 <p align="center">
-  Building reliable data pipelines, warehouses and analytics on top of a strong backend foundation.<br>
-  <b>Python · SQL · Airflow · Spark · S3 · PostgreSQL · Docker</b>
+  <a href="https://github.com/mihail-grigorev/retail-demand-planning"><img src="./assets/readme/order.svg" width="100%" alt="Михаил Григорьев. Пример расчёта закупки — при потребности 186,9 пачки нужно заказать 16 коробок по 12 пачек."></a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Data%20Engineer%20roles-2ea44f?style=for-the-badge" alt="Open to work">
-  <a href="https://github.com/mihail-grigorev"><img src="https://img.shields.io/badge/GitHub-mihail--grigorev-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
-</p>
+Проектирую процессы и API, пишу на Python и SQL, собираю витрины данных. Мне интересно, как правило из разговора с заказчиком превращается в условие в коде и как проверить, что оно работает.
+
+Например, **почему заказать 192 пачки кофе, если нужно 186,9?** Поставщик отгружает коробками по 12. В учебном проекте я связал [условия закупки](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/docs/requirements.md), [расчёт](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/prototype/forecast_and_procurement_engine.py) и [пять тестов](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/prototype/test_rules.py). Один из них проверяет именно это округление.
+
+## Проекты и навыки
+
+В каждом разделе собраны работы одного профессионального направления. Название проекта ведёт в репозиторий, ссылки в описании открывают конкретные схемы, код или тесты.
+
+### Системный и бизнес-анализ
+
+**[person-matching-etl](https://github.com/mihail-grigorev/person-matching-etl) · Как различить тёзок**<br>
+Описал, когда связывать записи из двух систем и когда отправлять их на ручную проверку. В [таблице решений](https://github.com/mihail-grigorev/person-matching-etl/blob/main/docs/matching.md) разобрал пороги 0,80 и 0,92. В [проекте Review API](https://github.com/mihail-grigorev/person-matching-etl/blob/main/docs/review-api.md) предусмотрел повтор запроса и конфликт версий.
+
+**[retail-demand-planning](https://github.com/mihail-grigorev/retail-demand-planning) · От продажи до заказа поставщику**<br>
+Сопоставил [процессы AS-IS и TO-BE](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/processes/README.md) в BPMN, выделил точки согласования и описал [архитектуру C4](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/architecture/README.md). В [схеме ClickHouse](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/data/schema.sql) разделил рекомендованный и утверждённый объёмы закупки.
+
+**[ilfa-ai-crm](https://github.com/mihail-grigorev/ilfa-ai-crm) · CRM для сети клиник**<br>
+В проекте можно проследить путь данных о визите от [диаграммы последовательности UML](https://github.com/mihail-grigorev/ilfa-ai-crm/blob/main/component/UML_Sequence.png) и [модели данных](https://github.com/mihail-grigorev/ilfa-ai-crm/blob/main/component/ER-DIAGRAM.png) до [ночного расчёта в Airflow](https://github.com/mihail-grigorev/ilfa-ai-crm/blob/main/code/airflow/dags/ilfa_nightly.py). Отдельный [модуль обработки данных](https://github.com/mihail-grigorev/ilfa-ai-crm/blob/main/code/backend/app/services/pii_guard.py) маскирует идентификаторы перед обращением к языковой модели.
+
+### Инженерия данных и хранилища
+
+**[omniretail-pipeline](https://github.com/mihail-grigorev/omniretail-pipeline) · История заказов**<br>
+Как узнать, какой профиль клиента действовал в момент покупки? В [преобразовании на Spark](https://github.com/mihail-grigorev/omniretail-pipeline/blob/main/scripts/spark/etl_greenplum_scd2.py) версии профиля имеют интервалы действия по модели SCD Type 2. Для аналитических запросов спроектирована [витрина ClickHouse](https://github.com/mihail-grigorev/omniretail-pipeline/blob/main/sql/clickhouse/03_wide_flat_mart.sql).
+
+**[sneaker-data-lakehouse](https://github.com/mihail-grigorev/sneaker-data-lakehouse) · Выручка с учётом возвратов**<br>
+Связал этапы Bronze, Silver и Gold в [DAG Airflow](https://github.com/mihail-grigorev/sneaker-data-lakehouse/blob/main/dags/sneakers_pipline_dag.py). В [коде PySpark](https://github.com/mihail-grigorev/sneaker-data-lakehouse/blob/main/scripts/silver_to_gold.py) продажи и возвраты агрегируются по бренду и каналу, а дневной результат загружается в PostgreSQL.
+
+### Аналитика, BI и машинное обучение
+
+**[price_analytics](https://github.com/mihail-grigorev/price_analytics) · Сравнение цен конкурентов**<br>
+В командном проекте «Барни» сначала нужно понять, один ли это товар. [Правила сопоставления](https://github.com/mihail-grigorev/price_analytics/blob/main/barni_monitor/domain.py) приводят характеристики к общему формату. [Модель хранения](https://github.com/mihail-grigorev/price_analytics/blob/main/docs/normalization_and_storage.md) показывает, откуда берутся данные для сравнения цен в Superset.
+
+**[receiptAI](https://github.com/mihail-grigorev/receiptAI) · Рекомендации по чекам**<br>
+В командном исследовании из синтетического чека скрывали один товар и проверяли, попадёт ли он в три рекомендации. Здесь можно изучить [сравнение алгоритмов](https://github.com/mihail-grigorev/receiptAI/blob/main/research/methods/compare.py), [план пилота](https://github.com/mihail-grigorev/receiptAI/blob/main/research/business/pilot.md) и [отчёт](https://github.com/mihail-grigorev/receiptAI/blob/main/final/report.pdf). Влияние на продажи ещё предстоит измерить.
+
+**[intro-profession](https://github.com/mihail-grigorev/intro-profession) · Анализ ассортимента**<br>
+В Loginom исследовал продажи и разделил товары по вкладу в результат и стабильности спроса. В репозитории есть [разбор ABC–XYZ-анализа](https://github.com/mihail-grigorev/intro-profession/blob/main/reflection3.md) и [ноутбук с примером REST API](https://github.com/mihail-grigorev/intro-profession/blob/main/rest_api_demo.ipynb).
+
+### Серверная разработка и интеграции
+
+**[ServFlow](https://github.com/mihail-grigorev/ServFlow) · Выезды сервисных инженеров**<br>
+[Правила обработки заявки](https://github.com/mihail-grigorev/ServFlow/blob/main/backend/rules_engine.py) помогают определить оборудование и проверить гарантию. [Тест повторного назначения](https://github.com/mihail-grigorev/ServFlow/blob/main/tests/test_duplicate_dispatch.py) показывает, как проверяется защита от дублей.
+
+**[ai_bot_platform](https://github.com/mihail-grigorev/ai_bot_platform) · Управление Telegram-ботами**<br>
+В [асинхронном менеджере](https://github.com/mihail-grigorev/ai_bot_platform/blob/main/backend/app/services/bot_manager.py) реализованы запуск и остановка отдельных ботов. За обращения к языковой модели отвечает [клиент Groq](https://github.com/mihail-grigorev/ai_bot_platform/blob/main/backend/app/services/groq_client.py).
+
+**[medical_center](https://github.com/mihail-grigorev/medical_center) · Связь с врачом**<br>
+В [приложении Flask](https://github.com/mihail-grigorev/medical_center/blob/main/backend/app.py) собраны регистрация, авторизация по JWT и обмен сообщениями через Socket.IO.
+
+**[samara-region-site](https://github.com/mihail-grigorev/samara-region-site) · Путеводитель по Самарской области**<br>
+В [серверной части](https://github.com/mihail-grigorev/samara-region-site/blob/main/back/main.py) можно посмотреть поиск мест и работу с избранным, в [скрипте переноса](https://github.com/mihail-grigorev/samara-region-site/blob/main/back/sql_to_mongo.py) — преобразование данных из SQL для MongoDB.
+
+**[SecuryVis](https://github.com/mihail-grigorev/SecuryVis) · Учёт рабочего времени**<br>
+В [API на Flask](https://github.com/mihail-grigorev/SecuryVis/blob/main/backend/main.py) разделены вход сотрудника и администратора, приём событий и работа с данными организации.
 
 ---
 
-## 👤 About
-
-Data Engineer with hands-on experience designing ETL/ELT pipelines, data lakes and analytical datamarts, coming from a production backend background (asynchronous microservices, REST APIs, database-intensive systems).
-
-I apply clean-code architecture, ACID guarantees, query optimization and containerized deployments to analytical pipelines: **idempotent, retry-safe and reproducible**, with data-quality checks built in.
-
-**What I do:** data pipelines & orchestration · data lake / DWH modeling · SQL analytics & metrics · data cleaning & entity resolution · batch processing with Spark
-
----
-
-## 🛠️ Tech Stack
-
-### 🧱 Data Engineering Core
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/S3%20API-569A31?style=flat-square&logo=amazons3&logoColor=white)
-![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
-![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apache&logoColor=white)
-
-### 🗄️ Databases & Warehouses
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=flat-square&logo=clickhouse&logoColor=black)
-![Greenplum](https://img.shields.io/badge/Greenplum-00A94F?style=flat-square&logo=greenplum&logoColor=white)
-
-### 🔁 Orchestration & Transformation
-![Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-
-### 🌊 Big Data & Streaming
-![Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
-### ⚙️ Infrastructure & Tooling
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-### 🧩 Backend Foundation
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![AsyncIO](https://img.shields.io/badge/AsyncIO-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![aiogram](https://img.shields.io/badge/aiogram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
-
----
-
-## 💡 What My Backend Background Brings to Data
-
-* **Engineered code, not scripts:** production-grade modular Python with type annotations, clean OOP/functional patterns and tests.
-* **Deep database awareness:** transactions, locking, connection pooling, relational schemas.
-* **Reliability mindset:** failure recovery, idempotent retries, reproducible Docker environments.
-
----
-
-<p align="center">
-  📬 <a href="https://github.com/mihail-grigorev">github.com/mihail-grigorev</a>
-</p>
+[Все публичные репозитории](https://github.com/mihail-grigorev?tab=repositories&type=public) · [Исходники этого профиля](https://github.com/mihail-grigorev/mihail-grigorev)

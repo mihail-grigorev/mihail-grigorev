@@ -1,0 +1,26 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="name detail" font-family="Segoe UI,Arial,sans-serif">
+  <title id="name">Михаил Григорьев · Проекты и навыки</title>
+  <desc id="detail">Пример из расчёта закупок. Чтобы покрыть потребность в 186,9 пачки, нужно заказать 16 коробок по 12 пачек.</desc>
+  <defs>
+    <g id="box" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round">
+      <path d="M0 10 21 0 42 10 42 34 21 45 0 34Z" fill="currentColor" fill-opacity=".09"/>
+      <path d="m0 10 21 11 21-11M21 21v24M10 5l22 11v9"/>
+    </g>
+    <g id="row"><use xlink:href="#box"/><use xlink:href="#box" x="59"/><use xlink:href="#box" x="118"/><use xlink:href="#box" x="177"/></g>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="#102430"/>
+  <g transform="translate(52 0)">
+    <text y="60" font-size="24" font-weight="600" letter-spacing="3" fill="#67e3bf">ПРОЕКТЫ  /  @mihail-grigorev</text>
+    <text y="146" font-size="74" font-weight="700" fill="#f6f5e9" letter-spacing="-2">Михаил Григорьев</text>
+    <path d="M0 184H760" stroke="#b5ced4" stroke-opacity=".38"/>
+    <text y="228" font-size="22" fill="#b5ced4">Потребность</text>
+    <text x="347" y="228" font-size="22" fill="#b5ced4">Заказ целыми коробками</text>
+    <text y="276" font-size="37" fill="#f6f5e9" font-weight="600">186,9 пачки</text>
+    <path d="M245 263h65m-12-12 12 12-12 12" fill="none" stroke="#67e3bf" stroke-width="3"/>
+    <text x="347" y="276" font-size="37" fill="#ffd075" font-weight="600">16 × 12 = 192 пачки</text>
+  </g>
+  <g transform="translate(912 51)" color="#67e3bf">
+    <use xlink:href="#row"/><use xlink:href="#row" y="57"/><use xlink:href="#row" y="114"/>
+    <use xlink:href="#box" y="171"/><use xlink:href="#box" x="59" y="171"/><use xlink:href="#box" x="118" y="171"/><use xlink:href="#box" x="177" y="171" color="#ffd075"/>
+  </g>
+</svg>
