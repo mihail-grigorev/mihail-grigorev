@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="366" viewBox="0 0 1200 366" font-family="Segoe UI,Arial,sans-serif">
+<title>Михаил Григорьев</title>
+<desc>AI, Data Engineering, аналитика данных и системный анализ</desc>
+<defs>
+<clipPath id="frame"><rect width="1200" height="366" rx="26"/></clipPath>
+<linearGradient id="fade"><stop stop-color="#081226" offset="0.44"/><stop stop-color="#081226" stop-opacity="1" offset="0.563"/><stop stop-color="#081226" stop-opacity="0" offset="0.661"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#80f1e0"/><stop offset="1" stop-color="#99b7ff"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="366" fill="#081226"/>
+<image x="650" y="0" width="550" height="366" preserveAspectRatio="xMidYMid slice" xlink:href="hero-subject.png"/>
+<rect width="1200" height="366" fill="url(#fade)"/>
+<g transform="translate(57 0)">
+<text y="77" fill="#89dcf3" font-family="Consolas,monospace" font-size="24" letter-spacing="1">@mihail-grigorev</text>
+<text y="175" font-size="74" letter-spacing="-2.5" font-weight="700" fill="#f3f8ff">Михаил Григорьев</text>
+<text y="245" fill="url(#ink)" font-size="32" font-weight="600">AI  ·  Data Engineering</text>
+<text y="291" fill="#d3e2fe" font-size="30">Аналитика данных  ·  Системный анализ</text>
+</g></g></svg>

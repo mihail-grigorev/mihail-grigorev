@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/readme/profile.svg" width="100%" alt="Михаил Григорьев — AI, Data Engineering, аналитика данных и системный анализ">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/readme/hero-small.png">
+    <img src="./assets/readme/hero.png" width="100%" alt="Михаил Григорьев — AI, Data Engineering, аналитика данных и системный анализ">
+  </picture>
 </p>
 
 Проектирую процессы и API, строю хранилища и витрины данных, подключаю языковые модели к сервисам. Раньше занимался бэкендом на Python. Этот опыт помогает мне связывать требования к системе с устройством API и баз данных.
@@ -7,7 +10,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/readme/ai-small.svg">
-  <img src="./assets/readme/ai.svg" width="100%" alt="AI и языковые модели · Python, Ollama, Gemini, FastAPI, aiogram">
+  <img src="./assets/readme/ai.svg" width="100%" alt="AI и языковые модели · Python, Ollama, Gemini, FastAPI, aiogram, Groq, HTTPX, JSON, asyncio, Pydantic, LLM API, Telegram, Motor, MongoDB, PII Guard, Системные промпты, Маскирование данных, Проверка ответов LLM">
 </picture>
 </p>
 
@@ -20,7 +23,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/readme/data-small.svg">
-  <img src="./assets/readme/data.svg" width="100%" alt="Data Engineering · Airflow, Spark, Kafka, MinIO, PostgreSQL">
+  <img src="./assets/readme/data.svg" width="100%" alt="Data Engineering · Airflow, Spark, Kafka, MinIO, PostgreSQL, PySpark, S3, Parquet, Docker, Greenplum, Boto3, Outbox, DAG, SCD2, Spark SQL, ETL и DWH, Контроль качества, Потоковая обработка">
 </picture>
 </p>
 
@@ -33,7 +36,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/readme/bi-small.svg">
-  <img src="./assets/readme/bi.svg" width="100%" alt="Аналитика данных и BI · SQL, ClickHouse, Superset, pytest, Docker">
+  <img src="./assets/readme/bi.svg" width="100%" alt="Аналитика данных и BI · SQL, ClickHouse, Superset, pytest, Сбор цен, pandas, NumPy, RFM, LTV, WAPE, KPI, Excel, Croston, RapidFuzz, Playwright, Сопоставление товаров, Прогноз спроса, Сверка выручки">
 </picture>
 </p>
 
@@ -46,7 +49,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/readme/analysis-small.svg">
-  <img src="./assets/readme/analysis.svg" width="100%" alt="Системный анализ · C4, BPMN, UML, ER-модели, REST API">
+  <img src="./assets/readme/analysis.svg" width="100%" alt="Системный анализ · C4, BPMN, UML, ER-модели, REST API, DFD, PlantUML, AS-IS, TO-BE, SQL DDL, RBAC, HTTP, JSON, ETL, SLA, Бизнес-правила, Контракты API, Критерии приёмки">
 </picture>
 </p>
 
@@ -62,7 +65,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/readme/backend-small.svg">
-  <img src="./assets/readme/backend.svg" width="100%" alt="Бэкенд и API · Flask, JWT, Socket.IO, MySQL, MongoDB">
+  <img src="./assets/readme/backend.svg" width="100%" alt="Бэкенд и API · Flask, JWT, Socket.IO, MySQL, MongoDB, FastAPI, Uvicorn, PyMongo, bcrypt, SQLAlchemy, Git, Docker, pytest, OCR, WebSocket, Авторизация, Обмен событиями, Миграция данных">
 </picture>
 </p>
 
