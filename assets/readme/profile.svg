@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="292" viewBox="0 0 1200 292" role="img" aria-labelledby="name detail">
+  <title id="name">Михаил Григорьев</title>
+  <desc id="detail">AI, Data Engineering, аналитика данных и системный анализ.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".3">
+      <stop stop-color="#0b1122"/><stop offset=".62" stop-color="#101c37"/><stop offset="1" stop-color="#1b1744"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1=".9" x2="1" y2=".1">
+      <stop stop-color="#0e1c36"/><stop offset=".35" stop-color="#4ee6d8"/><stop offset=".65" stop-color="#679dff"/><stop offset="1" stop-color="#ce8fff"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="292" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="292" fill="url(#sky)"/>
+    <g transform="translate(68 0)" fill="none" stroke="url(#silk)" stroke-width="1.7">
+      <path opacity="0.52" d="M566 315 C851 290 880 -160 1076 94 S1360 340 1390 30"/>
+      <path opacity="0.56" d="M572 315 C849 282 883 -141 1079 98 S1360 323 1390 30"/>
+      <path opacity="0.59" d="M578 315 C847 274 886 -122 1082 102 S1360 306 1390 30"/>
+      <path opacity="0.62" d="M584 315 C845 266 889 -103 1085 106 S1360 289 1390 30"/>
+      <path opacity="0.66" d="M590 315 C843 258 892 -84 1088 110 S1360 272 1390 30"/>
+      <path opacity="0.69" d="M596 315 C841 250 895 -65 1091 114 S1360 255 1390 30"/>
+      <path opacity="0.72" d="M602 315 C839 242 898 -46 1094 118 S1360 238 1390 30"/>
+      <path opacity="0.75" d="M608 315 C837 234 901 -27 1097 122 S1360 221 1390 30"/>
+      <path opacity="0.78" d="M614 315 C835 226 904 -8 1100 126 S1360 204 1390 30"/>
+      <path opacity="0.80" d="M620 315 C833 218 907 11 1103 130 S1360 187 1390 30"/>
+      <path opacity="0.82" d="M626 315 C831 210 910 30 1106 134 S1360 170 1390 30"/>
+      <path opacity="0.84" d="M632 315 C829 202 913 49 1109 138 S1360 153 1390 30"/>
+      <path opacity="0.86" d="M638 315 C827 194 916 68 1112 142 S1360 136 1390 30"/>
+      <path opacity="0.87" d="M644 315 C825 186 919 87 1115 146 S1360 119 1390 30"/>
+      <path opacity="0.89" d="M650 315 C823 178 922 106 1118 150 S1360 102 1390 30"/>
+      <path opacity="0.89" d="M656 315 C821 170 925 125 1121 154 S1360 85 1390 30"/>
+      <path opacity="0.90" d="M662 315 C819 162 928 144 1124 158 S1360 68 1390 30"/>
+      <path opacity="0.90" d="M668 315 C817 154 931 163 1127 162 S1360 51 1390 30"/>
+      <path opacity="0.90" d="M674 315 C815 146 934 182 1130 166 S1360 34 1390 30"/>
+      <path opacity="0.89" d="M680 315 C813 138 937 201 1133 170 S1360 17 1390 30"/>
+      <path opacity="0.89" d="M686 315 C811 130 940 220 1136 174 S1360 0 1390 30"/>
+      <path opacity="0.87" d="M692 315 C809 122 943 239 1139 178 S1360 -17 1390 30"/>
+      <path opacity="0.86" d="M698 315 C807 114 946 258 1142 182 S1360 -34 1390 30"/>
+      <path opacity="0.84" d="M704 315 C805 106 949 277 1145 186 S1360 -51 1390 30"/>
+      <path opacity="0.82" d="M710 315 C803 98 952 296 1148 190 S1360 -68 1390 30"/>
+      <path opacity="0.80" d="M716 315 C801 90 955 315 1151 194 S1360 -85 1390 30"/>
+      <path opacity="0.78" d="M722 315 C799 82 958 334 1154 198 S1360 -102 1390 30"/>
+      <path opacity="0.75" d="M728 315 C797 74 961 353 1157 202 S1360 -119 1390 30"/>
+      <path opacity="0.72" d="M734 315 C795 66 964 372 1160 206 S1360 -136 1390 30"/>
+      <path opacity="0.69" d="M740 315 C793 58 967 391 1163 210 S1360 -153 1390 30"/>
+      <path opacity="0.66" d="M746 315 C791 50 970 410 1166 214 S1360 -170 1390 30"/>
+      <path opacity="0.62" d="M752 315 C789 42 973 429 1169 218 S1360 -187 1390 30"/>
+      <path opacity="0.59" d="M758 315 C787 34 976 448 1172 222 S1360 -204 1390 30"/>
+      <path opacity="0.56" d="M764 315 C785 26 979 467 1175 226 S1360 -221 1390 30"/>
+      <path opacity="0.52" d="M770 315 C783 18 982 486 1178 230 S1360 -238 1390 30"/>
+    </g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <text x="58" y="132" fill="#f3f6ff" font-size="76" font-weight="700" letter-spacing="-2">Михаил Григорьев</text>
+      <text x="61" y="199" fill="#b9ddfa" font-size="30" font-weight="500">AI   ·   Data Engineering   ·   Data Analytics   ·   Systems Analysis</text>
+    </g>
+  </g>
+</svg>
