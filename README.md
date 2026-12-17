@@ -18,34 +18,34 @@
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/readme/ai-small.svg">
-    <img src="./assets/readme/ai.svg" width="100%" alt="Искусственный интеллект · Python · LLM API (Gemini) · Ollama · FastAPI · asyncio · aiogram">
+    <source media="(max-width: 600px)" srcset="./assets/readme/mono/ai-small.svg">
+    <img src="./assets/readme/mono/ai.svg" width="100%" alt="Искусственный интеллект · Python · LLM API (Gemini) · Ollama · FastAPI · asyncio · aiogram">
   </picture>
 </p>
 
-<img src="./assets/readme/ilfa.svg" width="22" alt="Значок Ильфа">  **[Ильфа · CRM для сети клиник](https://github.com/mihail-grigorev/ilfa-ai-crm)**<br>
+<img src="./assets/readme/mono/ilfa.svg" width="22" alt="Значок Ильфа">  **[Ильфа · CRM для сети клиник](https://github.com/mihail-grigorev/ilfa-ai-crm)**<br>
 Для повторного контакта с пациентом сервис анализирует визит и готовит [сценарий звонка](https://github.com/mihail-grigorev/ilfa-ai-crm/blob/main/code/backend/app/services/call_script.py). Основная модель работает локально через Ollama, резервная — через Gemini API.
 
-<img src="./assets/readme/aibot.svg" width="22" alt="Значок Платформа Telegram-ботов">  **[Платформа Telegram-ботов](https://github.com/mihail-grigorev/ai_bot_platform)**<br>
+<img src="./assets/readme/mono/aibot.svg" width="22" alt="Значок Платформа Telegram-ботов">  **[Платформа Telegram-ботов](https://github.com/mihail-grigorev/ai_bot_platform)**<br>
 Для каждого бота можно задать свои инструкции и подключить оператора к диалогу. Асинхронный менеджер позволяет [запускать и останавливать ботов по отдельности](https://github.com/mihail-grigorev/ai_bot_platform/blob/main/backend/app/services/bot_manager.py).
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/readme/data-small.svg">
-    <img src="./assets/readme/data.svg" width="100%" alt="Инженерия данных · Apache Airflow · Apache Spark / PySpark · SQL · S3 / MinIO · Docker · Apache Kafka">
+    <source media="(max-width: 600px)" srcset="./assets/readme/mono/data-small.svg">
+    <img src="./assets/readme/mono/data.svg" width="100%" alt="Инженерия данных · Apache Airflow · Apache Spark / PySpark · SQL · S3 / MinIO · Docker · Apache Kafka">
   </picture>
 </p>
 
 **[Продажи и возвраты интернет-магазина](https://github.com/mihail-grigorev/sneaker-data-lakehouse)** · учебный проект<br>
 Настроил ежедневную обработку заказов в Airflow и PySpark. В [витрине PostgreSQL](https://github.com/mihail-grigorev/sneaker-data-lakehouse/blob/main/scripts/silver_to_gold.py) можно сравнить выручку за вычетом возвратов по брендам и каналам продаж.
 
-<img src="./assets/readme/omniretail.svg" width="22" alt="Значок OmniRetail">  **[OmniRetail · История заказов](https://github.com/mihail-grigorev/omniretail-pipeline)** · прототип<br>
+<img src="./assets/readme/mono/omniretail.svg" width="22" alt="Значок OmniRetail">  **[OmniRetail · История заказов](https://github.com/mihail-grigorev/omniretail-pipeline)** · прототип<br>
 Чтобы изменения профиля клиента не искажали старые отчёты, я [связал заказ с версией профиля на дату покупки](https://github.com/mihail-grigorev/omniretail-pipeline/blob/main/scripts/spark/etl_greenplum_scd2.py). В Spark для каждой версии рассчитывается период действия.
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/readme/bi-small.svg">
-    <img src="./assets/readme/bi.svg" width="100%" alt="Аналитика данных · SQL · ClickHouse · PostgreSQL · Python · DWH / Витрины данных · Data Quality">
+    <source media="(max-width: 600px)" srcset="./assets/readme/mono/bi-small.svg">
+    <img src="./assets/readme/mono/bi.svg" width="100%" alt="Аналитика данных · SQL · ClickHouse · PostgreSQL · Python · DWH / Витрины данных · Data Quality">
   </picture>
 </p>
 
@@ -57,8 +57,8 @@
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/readme/analysis-small.svg">
-    <img src="./assets/readme/analysis.svg" width="100%" alt="Системный анализ · BPMN 2.0 · UML · C4 Model · REST API · OpenAPI · ER-моделирование · Проектирование БД">
+    <source media="(max-width: 600px)" srcset="./assets/readme/mono/analysis-small.svg">
+    <img src="./assets/readme/mono/analysis.svg" width="100%" alt="Системный анализ · BPMN 2.0 · UML · C4 Model · REST API · OpenAPI · ER-моделирование · Проектирование БД">
   </picture>
 </p>
 
@@ -70,15 +70,15 @@
 
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/readme/backend-small.svg">
-    <img src="./assets/readme/backend.svg" width="100%" alt="Серверная разработка · Python · FastAPI · PostgreSQL · Flask · MongoDB · Git">
+    <source media="(max-width: 600px)" srcset="./assets/readme/mono/backend-small.svg">
+    <img src="./assets/readme/mono/backend.svg" width="100%" alt="Серверная разработка · Python · FastAPI · PostgreSQL · Flask · MongoDB · Git">
   </picture>
 </p>
 
-<img src="./assets/readme/medical.svg" width="22" alt="Значок Медицинский центр">  **[Медицинский центр](https://github.com/mihail-grigorev/medical_center)**<br>
+<img src="./assets/readme/mono/medical.svg" width="22" alt="Значок Медицинский центр">  **[Медицинский центр](https://github.com/mihail-grigorev/medical_center)**<br>
 Реализовал вход в личный кабинет и обмен сообщениями с врачом через Flask и Socket.IO.
 
-<img src="./assets/readme/samara.png" width="22" alt="Значок Путеводитель по Самарской области">  **[Путеводитель по Самарской области](https://github.com/mihail-grigorev/samara-region-site)**<br>
+<img src="./assets/readme/mono/samara.png" width="22" alt="Значок Путеводитель по Самарской области">  **[Путеводитель по Самарской области](https://github.com/mihail-grigorev/samara-region-site)**<br>
 Разработал API для поиска мест и работы с избранным. Подготовил перенос данных из MySQL в MongoDB.
 
 **[SecuryVis · Учёт рабочего времени](https://github.com/mihail-grigorev/SecuryVis)**<br>
