@@ -1,81 +1,94 @@
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/readme/hero-small.png">
-    <img src="./assets/readme/hero.png" width="100%" alt="Михаил Григорьев — AI, Data Engineering, аналитика данных и системный анализ">
-  </picture>
+<p>
+  <img src="./assets/readme/hero.svg" width="100%" alt="Михаил Григорьев · AI · Data Engineering · Data Analytics · Systems Analysis">
 </p>
 
-Начинал с бэкенда на **Python**. Сейчас проектирую системы, готовлю данные для аналитики и встраиваю AI в сервисы.
+**Ищу стажировку / Junior · Москва / удалённо**　**[Написать в Telegram](https://t.me/grigoriev_mihail)** · [Исходники профиля](https://github.com/mihail-grigorev/mihail-grigorev)
 
-В [проекте по закупкам](https://github.com/mihail-grigorev/retail-demand-planning) я учёл, что **нулевые продажи могут означать пустую полку**. Для таких дней прототип оценивает спрос по дням, когда товар был в наличии.
+## Обо мне
 
-**[Написать мне в Telegram](https://t.me/grigoriev_mihail)**
+Начинал с Python-бэкенда. **6 месяцев стажировался в медицинской компании** — проектировал базу данных заказов и аккаунтов, писал серверную логику.<br>
+Учусь на 1-м курсе РЭУ им. Г. В. Плеханова (09.03.02). В проектах моделирую процессы, строю пайплайны данных и встраиваю языковые модели в сервисы.
+
+## Что выделяет мои проекты
+
+- **Спрос при пустой полке.** [Прототип закупок](https://github.com/mihail-grigorev/retail-demand-planning) восстанавливает спрос только за дни без товара. Если товар был на полке, ноль продаж остаётся нулём.
+- **Работа с LLM.** CRM [маскирует идентификаторы пациента](https://github.com/mihail-grigorev/ilfa-ai-crm/blob/main/code/backend/app/services/pii_guard.py) до запроса к модели. При сбое [анализ продолжается по правилам](https://github.com/mihail-grigorev/ilfa-ai-crm/blob/main/code/backend/app/services/llm_service.py).
+- **Сравнение цен.** В командном проекте «Барни» система автоматически сопоставила **41 из 46 предложений** в [тестовой выборке](https://github.com/mihail-grigorev/price_analytics/blob/main/docs/matching_full.csv). Остальные 5 передала на ручную проверку.
+- **Защита от двойного назначения.** В ServFlow блокировка записи в БД не даёт отправить двух инженеров по одной заявке. Сценарий проверяет [тест с параллельными запросами](https://github.com/mihail-grigorev/ServFlow/blob/main/tests/test_duplicate_dispatch.py).
 
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/readme/ai-small.svg">
-    <img src="./assets/readme/ai.svg" width="100%" alt="Искусственный интеллект · Python · Ollama">
+    <img src="./assets/readme/ai.svg" width="100%" alt="Искусственный интеллект · Python · LLM API (Gemini) · Ollama · FastAPI · asyncio · aiogram">
   </picture>
 </p>
 
-<img src="./assets/readme/ilfa.svg" width="24" alt="Значок Ильфа">  **[Ильфа · CRM для сети клиник](https://github.com/mihail-grigorev/ilfa-ai-crm)**<br>
-Сервис готовит [сценарий звонка](https://github.com/mihail-grigorev/ilfa-ai-crm/blob/main/code/backend/app/services/call_script.py) после визита пациента. Перед запросом к языковой модели он [маскирует идентификаторы пациента](https://github.com/mihail-grigorev/ilfa-ai-crm/blob/main/code/backend/app/services/pii_guard.py). Если модель недоступна, [анализ продолжается по заданным правилам](https://github.com/mihail-grigorev/ilfa-ai-crm/blob/main/code/backend/app/services/llm_service.py).
+<img src="./assets/readme/ilfa.svg" width="22" alt="Значок Ильфа">  **[Ильфа · CRM для сети клиник](https://github.com/mihail-grigorev/ilfa-ai-crm)**<br>
+Для повторного контакта с пациентом сервис анализирует визит и готовит [сценарий звонка](https://github.com/mihail-grigorev/ilfa-ai-crm/blob/main/code/backend/app/services/call_script.py). Основная модель работает локально через Ollama, резервная — через Gemini API.
 
-<img src="./assets/readme/aibot.svg" width="24" alt="Значок AI Bot Platform">  **[Платформа Telegram-ботов](https://github.com/mihail-grigorev/ai_bot_platform)**<br>
-Из одной панели можно [запускать и останавливать ботов](https://github.com/mihail-grigorev/ai_bot_platform/blob/main/backend/app/services/bot_manager.py), задавать каждому свои инструкции и подключать оператора к переписке.
+<img src="./assets/readme/aibot.svg" width="22" alt="Значок Платформа Telegram-ботов">  **[Платформа Telegram-ботов](https://github.com/mihail-grigorev/ai_bot_platform)**<br>
+Для каждого бота можно задать свои инструкции и подключить оператора к диалогу. Асинхронный менеджер позволяет [запускать и останавливать ботов по отдельности](https://github.com/mihail-grigorev/ai_bot_platform/blob/main/backend/app/services/bot_manager.py).
 
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/readme/data-small.svg">
-    <img src="./assets/readme/data.svg" width="100%" alt="Инженерия данных · Airflow · Spark">
+    <img src="./assets/readme/data.svg" width="100%" alt="Инженерия данных · Apache Airflow · Apache Spark / PySpark · SQL · S3 / MinIO · Docker · Apache Kafka">
   </picture>
 </p>
 
-**[Продажи и возвраты интернет-магазина](https://github.com/mihail-grigorev/sneaker-data-lakehouse)**<br>
-Настроил ежедневную обработку заказов. В [итоговой витрине](https://github.com/mihail-grigorev/sneaker-data-lakehouse/blob/main/scripts/silver_to_gold.py) можно сравнить выручку за вычетом возвратов по брендам и каналам продаж.
+**[Продажи и возвраты интернет-магазина](https://github.com/mihail-grigorev/sneaker-data-lakehouse)** · учебный проект<br>
+Настроил ежедневную обработку заказов в Airflow и PySpark. В [витрине PostgreSQL](https://github.com/mihail-grigorev/sneaker-data-lakehouse/blob/main/scripts/silver_to_gold.py) можно сравнить выручку за вычетом возвратов по брендам и каналам продаж.
 
-<img src="./assets/readme/omniretail.svg" width="24" alt="Значок OmniRetail">  **[OmniRetail · История заказов](https://github.com/mihail-grigorev/omniretail-pipeline)**<br>
-Если клиент изменил профиль, в отчёте по старой покупке важны данные на дату заказа. Для этого я [связал каждый заказ с нужной версией профиля](https://github.com/mihail-grigorev/omniretail-pipeline/blob/main/scripts/spark/etl_greenplum_scd2.py).
+<img src="./assets/readme/omniretail.svg" width="22" alt="Значок OmniRetail">  **[OmniRetail · История заказов](https://github.com/mihail-grigorev/omniretail-pipeline)** · прототип<br>
+Чтобы изменения профиля клиента не искажали старые отчёты, я [связал заказ с версией профиля на дату покупки](https://github.com/mihail-grigorev/omniretail-pipeline/blob/main/scripts/spark/etl_greenplum_scd2.py). В Spark для каждой версии рассчитывается период действия.
 
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/readme/bi-small.svg">
-    <img src="./assets/readme/bi.svg" width="100%" alt="Аналитика данных · SQL · ClickHouse">
+    <img src="./assets/readme/bi.svg" width="100%" alt="Аналитика данных · SQL · ClickHouse · PostgreSQL · Python · DWH / Витрины данных · Data Quality">
   </picture>
 </p>
 
 **[Мониторинг цен конкурентов](https://github.com/mihail-grigorev/price_analytics)** · командный проект<br>
-Чтобы сравнивать одинаковые товары из разных магазинов, команда привела характеристики к единому формату. В [тестовой выборке](https://github.com/mihail-grigorev/price_analytics/blob/main/docs/matching_full.csv) система автоматически сопоставила **41 из 46 предложений**. Остальные 5 передала на ручную проверку.
+Чтобы сравнивать одинаковые товары из разных магазинов, команда привела характеристики к единому формату. Дашборд Superset показывает разброс цен, скидки и наличие.
 
-<img src="./assets/readme/servflow.png" width="24" alt="Значок ServFlow">  **[ServFlow · Сервисные выезды](https://github.com/mihail-grigorev/ServFlow)**<br>
-Для диспетчера важны и динамика заявок, и защита от повторного назначения. В проекте есть [отчёты по событиям](https://github.com/mihail-grigorev/ServFlow/blob/main/backend/analytics.py) и [проверки на дубли](https://github.com/mihail-grigorev/ServFlow/blob/main/tests/test_duplicate_dispatch.py), в том числе при одновременных запросах.
+<img src="./assets/readme/servflow.png" width="22" alt="Значок ServFlow">  **[ServFlow · Сервисные выезды](https://github.com/mihail-grigorev/ServFlow)**<br>
+Диспетчеру нужна сводка по заявкам и динамика за период. Сервис сохраняет события в ClickHouse и строит по ним [сводные показатели и временные ряды](https://github.com/mihail-grigorev/ServFlow/blob/main/backend/analytics.py).
 
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/readme/analysis-small.svg">
-    <img src="./assets/readme/analysis.svg" width="100%" alt="Системный анализ · BPMN · UML">
+    <img src="./assets/readme/analysis.svg" width="100%" alt="Системный анализ · BPMN 2.0 · UML · C4 Model · REST API · OpenAPI · ER-моделирование · Проектирование БД">
   </picture>
 </p>
 
 **[Планирование закупок в рознице](https://github.com/mihail-grigorev/retail-demand-planning)** · учебный проект<br>
-Сопоставил текущий и целевой процессы в [пяти BPMN-моделях](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/processes/README.md). В [архитектуре C4](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/architecture/README.md) показал, где система рассчитывает заказ, а закупщик утверждает объём. [Пять тестов](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/prototype/test_rules.py) проверяют восстановление спроса, учёт остатков, ограничения поставщика и порог ошибки прогноза.
+В [пяти BPMN-моделях](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/processes/README.md) и [схемах C4](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/architecture/README.md) разделил расчёт заказа и его согласование. Правила расчёта проверил [пятью тестами на Python](https://github.com/mihail-grigorev/retail-demand-planning/blob/main/prototype/test_rules.py).
 
-**[Как не объединить данные двух тёзок](https://github.com/mihail-grigorev/person-matching-etl)** · проектирование<br>
-Описал, когда можно автоматически связать записи из кадровой и проектной систем, а когда нужен человек. В [проекте API](https://github.com/mihail-grigorev/person-matching-etl/blob/main/docs/review-api.md) предусмотрел случай, когда два специалиста одновременно меняют одну карточку.
+**[Сопоставление ФИО в двух системах](https://github.com/mihail-grigorev/person-matching-etl)** · проектирование<br>
+Описал, когда система может связать записи автоматически, а когда совпадение ФИО должен проверить человек. В [контракте API](https://github.com/mihail-grigorev/person-matching-etl/blob/main/docs/review-api.md) предусмотрел повтор запроса после сбоя связи и конфликт версий, если два специалиста меняют одну запись.
 
 <p>
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/readme/backend-small.svg">
-    <img src="./assets/readme/backend.svg" width="100%" alt="Серверная разработка · Flask · MongoDB">
+    <img src="./assets/readme/backend.svg" width="100%" alt="Серверная разработка · Python · FastAPI · PostgreSQL · Flask · MongoDB · Git">
   </picture>
 </p>
 
-В первых проектах я отвечал за серверную часть.
+<img src="./assets/readme/medical.svg" width="22" alt="Значок Медицинский центр">  **[Медицинский центр](https://github.com/mihail-grigorev/medical_center)**<br>
+Реализовал вход в личный кабинет и обмен сообщениями с врачом через Flask и Socket.IO.
 
-- <img src="./assets/readme/medical.svg" width="24" alt="Значок Медицинский центр">  **[Медицинский центр](https://github.com/mihail-grigorev/medical_center)** — вход в личный кабинет и обмен сообщениями с врачом.
-- <img src="./assets/readme/samara.png" width="24" alt="Значок Самарская область">  **[Путеводитель по Самарской области](https://github.com/mihail-grigorev/samara-region-site)** — поиск мест, избранное и перенос данных между базами.
-- **[SecuryVis](https://github.com/mihail-grigorev/SecuryVis)** — учёт рабочего времени и разделение доступа сотрудников и администраторов.
+<img src="./assets/readme/samara.png" width="22" alt="Значок Путеводитель по Самарской области">  **[Путеводитель по Самарской области](https://github.com/mihail-grigorev/samara-region-site)**<br>
+Разработал API для поиска мест и работы с избранным. Подготовил перенос данных из MySQL в MongoDB.
+
+**[SecuryVis · Учёт рабочего времени](https://github.com/mihail-grigorev/SecuryVis)**<br>
+Реализовал приём событий через Flask API и разделил доступ к данным для сотрудников и администраторов.
+
+## Опыт и образование
+
+**Backend-разработчик · стажировка, 6 месяцев** — серверная логика медицинского сервиса, проектирование БД заказов и аккаунтов.<br>
+**РЭУ им. Г. В. Плеханова · 1-й курс** — 09.03.02 «Информационные системы и технологии».
 
 ---
 
-[Связаться в Telegram](https://t.me/grigoriev_mihail) · [Исходники профиля](https://github.com/mihail-grigorev/mihail-grigorev)
+**Открыт к стажировкам и проектам — [написать в Telegram](https://t.me/grigoriev_mihail)** · [Исходники профиля](https://github.com/mihail-grigorev/mihail-grigorev)
